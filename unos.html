@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WELT - Unos vijesti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container">
+        <a href="index.html" class="brand">WELT</a>
+      </div>
+    </div>
+    <div class="navbar">
+      <div class="container">
+        <nav class="main-nav" id="primary-navigation" aria-label="Glavna navigacija">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="news.html">Beruf & Karriere</a></li>
+            <li><a href="unos.html">Unos</a></li>
+            <li><a href="index.html#food">Food</a></li>
+            <li><a href="index.html#administracija">Administracija</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="form-page">
+    <div class="container">
+      <section class="section-heading">
+        <h1>Unos novih vijesti</h1>
+      </section>
+
+      <div class="article-body form-card">
+        <form name="dojmovnik" method="POST" action="skripta.php" enctype="multipart/form-data" autocomplete="on">
+          <div class="form-item">
+            <label for="title">Naslov vijesti</label>
+            <div class="form-field">
+              <input type="text" id="title" name="title" class="form-field-textual" required autofocus>
+            </div>
+          </div>
+
+          <div class="form-item">
+            <label for="summary">Kratki sadržaj vijesti (do 50 znakova)</label>
+            <div class="form-field">
+              <textarea id="summary" name="summary" cols="30" rows="4" class="form-field-textual" required></textarea>
+            </div>
+          </div>
+
+          <div class="form-item">
+            <label for="content">Sadržaj vijesti</label>
+            <div class="form-field">
+              <textarea id="content" name="content" cols="30" rows="10" class="form-field-textual" required></textarea>
+            </div>
+          </div>
+
+          <div class="form-item">
+            <label for="category">Kategorija vijesti</label>
+            <div class="form-field">
+              <select id="category" name="category" class="form-field-textual" required>
+                <option value="">Odaberite kategoriju</option>
+                <option value="Sport">Sport</option>
+                <option value="Kultura">Kultura</option>
+                <option value="Tehnologija">Tehnologija</option>
+                <option value="Zdravlje">Zdravlje</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-item">
+            <label for="pphoto">Slika</label>
+            <div class="form-field">
+              <input type="file" id="pphoto" name="pphoto" accept="image/*" class="input-text">
+            </div>
+          </div>
+
+          <div class="form-item checkbox-group">
+            <label>
+              <input type="checkbox" id="archive" name="archive" value="true">
+              Spremiti u arhivu
+            </label>
+          </div>
+
+          <div class="form-item form-actions">
+            <button type="reset">Poništi</button>
+            <button type="submit">Prihvati</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand-footer">WELT</span>
+      <p>Autor: Kiara Vitas | e-mail: kvitas@tvz.hr | 2026</p>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
